@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Зерно — кофейная обжарочная</title>
+  <meta name="description" content="Свежеобжаренный кофе с доставкой: зерно, альтернатива и десерты.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="Зерно — на главную">
+        <svg class="logo__icon" viewBox="0 0 32 32" aria-hidden="true">
+          <ellipse cx="16" cy="16" rx="10" ry="14" transform="rotate(30 16 16)" />
+          <path d="M11 6c6 6 4 14 10 20" />
+        </svg>
+        <span class="logo__text">Зерно</span>
+      </a>
+
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-nav">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+
+      <nav class="nav" id="site-nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#about">О нас</a></li>
+          <li><a class="nav__link" href="#menu">Меню</a></li>
+          <li><a class="nav__link" href="#process">Обжарка</a></li>
+          <li><a class="nav__link" href="#faq">Вопросы</a></li>
+        </ul>
+        <a class="btn btn--primary nav__cta" href="#order">Заказать</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content reveal">
+          <p class="eyebrow">Обжариваем каждый понедельник</p>
+          <h1 class="hero__title">Кофе, который обжарили <span class="hero__accent">на этой неделе</span></h1>
+          <p class="hero__text">Привозим зелёное зерно из Эфиопии, Колумбии и Бразилии, обжариваем небольшими партиями и отправляем в день обжарки.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--lg" href="#order">Заказать кофе</a>
+            <a class="btn btn--ghost btn--lg" href="#menu">Смотреть меню</a>
+          </div>
+          <ul class="stats" aria-label="Зерно в цифрах">
+            <li class="stats__item"><span class="stats__value">12</span><span class="stats__label">сортов в наличии</span></li>
+            <li class="stats__item"><span class="stats__value">48 ч</span><span class="stats__label">от обжарки до вас</span></li>
+            <li class="stats__item"><span class="stats__value">4.9</span><span class="stats__label">средняя оценка</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__visual reveal" aria-hidden="true">
+          <svg class="cup" viewBox="0 0 320 320">
+            <circle class="cup__bg" cx="160" cy="160" r="150" />
+            <path class="cup__steam" d="M130 70c-12 18 12 26 0 44M160 60c-12 18 12 26 0 44M190 70c-12 18 12 26 0 44" />
+            <path class="cup__body" d="M80 130h150l-14 110a28 28 0 0 1-28 24h-66a28 28 0 0 1-28-24z" />
+            <path class="cup__handle" d="M228 150h16a24 24 0 0 1 0 48h-22" />
+            <ellipse class="cup__coffee" cx="155" cy="132" rx="72" ry="10" />
+            <ellipse class="cup__plate" cx="155" cy="270" rx="110" ry="14" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / FEATURES -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="eyebrow">Почему Зерно</p>
+        <h2 class="section__title">Делаем просто и честно</h2>
+        <ul class="features">
+          <li class="card feature reveal">
+            <span class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18" /></svg>
+            </span>
+            <h3 class="feature__title">Свежая обжарка</h3>
+            <p class="feature__text">Не держим кофе на складе месяцами. На пачке всегда стоит дата обжарки.</p>
+          </li>
+          <li class="card feature reveal">
+            <span class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" /><path d="M12 8v4l3 2" /></svg>
+            </span>
+            <h3 class="feature__title">Быстрая доставка</h3>
+            <p class="feature__text">Отправляем в день обжарки. По городу привезём за 2 часа.</p>
+          </li>
+          <li class="card feature reveal">
+            <span class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" /></svg>
+            </span>
+            <h3 class="feature__title">Помол под вас</h3>
+            <p class="feature__text">Смелем под турку, гейзер, эспрессо или фильтр. Или оставим в зерне.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- MENU WITH TABS -->
+    <section class="section section--raised" id="menu">
+      <div class="container">
+        <p class="eyebrow">Меню</p>
+        <h2 class="section__title">Что заварить сегодня</h2>
+
+        <div class="tabs" role="tablist" aria-label="Категории меню">
+          <button class="tabs__btn" type="button" role="tab" id="tab-espresso" aria-controls="panel-espresso" aria-selected="true">Эспрессо</button>
+          <button class="tabs__btn" type="button" role="tab" id="tab-filter" aria-controls="panel-filter" aria-selected="false" tabindex="-1">Альтернатива</button>
+          <button class="tabs__btn" type="button" role="tab" id="tab-dessert" aria-controls="panel-dessert" aria-selected="false" tabindex="-1">Десерты</button>
+        </div>
+
+        <div class="tabs__panel" role="tabpanel" id="panel-espresso" aria-labelledby="tab-espresso">
+          <ul class="products">
+            <li class="card product">
+              <span class="badge">Хит</span>
+              <h3 class="product__title">Бразилия Сантос</h3>
+              <p class="product__notes">Шоколад, орех, карамель</p>
+              <p class="product__price">690 ₽ <span class="product__weight">/ 250 г</span></p>
+            </li>
+            <li class="card product">
+              <h3 class="product__title">Колумбия Супремо</h3>
+              <p class="product__notes">Какао, красное яблоко</p>
+              <p class="product__price">750 ₽ <span class="product__weight">/ 250 г</span></p>
+            </li>
+            <li class="card product">
+              <h3 class="product__title">Смесь «Утро»</h3>
+              <p class="product__notes">Молочный шоколад, печенье</p>
+              <p class="product__price">620 ₽ <span class="product__weight">/ 250 г</span></p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="tabs__panel" role="tabpanel" id="panel-filter" aria-labelledby="tab-filter" hidden>
+          <ul class="products">
+            <li class="card product">
+              <span class="badge badge--accent">Новинка</span>
+              <h3 class="product__title">Эфиопия Иргачефф</h3>
+              <p class="product__notes">Жасмин, бергамот, персик</p>
+              <p class="product__price">890 ₽ <span class="product__weight">/ 250 г</span></p>
+            </li>
+            <li class="card product">
+              <h3 class="product__title">Кения АА</h3>
+              <p class="product__notes">Чёрная смородина, грейпфрут</p>
+              <p class="product__price">940 ₽ <span class="product__weight">/ 250 г</span></p>
+            </li>
+            <li class="card product">
+              <h3 class="product__title">Руанда Нянза</h3>
+              <p class="product__notes">Красный чай, клюква</p>
+              <p class="product__price">860 ₽ <span class="product__weight">/ 250 г</span></p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="tabs__panel" role="tabpanel" id="panel-dessert" aria-labelledby="tab-dessert" hidden>
+          <ul class="products">
+            <li class="card product">
+              <h3 class="product__title">Баскский чизкейк</h3>
+              <p class="product__notes">Сливочный, с карамельной корочкой</p>
+              <p class="product__price">320 ₽ <span class="product__weight">/ кусок</span></p>
+            </li>
+            <li class="card product">
+              <h3 class="product__title">Морковный торт</h3>
+              <p class="product__notes">Грецкий орех, крем-чиз</p>
+              <p class="product__price">290 ₽ <span class="product__weight">/ кусок</span></p>
+            </li>
+            <li class="card product">
+              <h3 class="product__title">Канеле</h3>
+              <p class="product__notes">Ваниль, ром, хрустящая корочка</p>
+              <p class="product__price">180 ₽ <span class="product__weight">/ шт</span></p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section section--dark" id="process">
+      <div class="container">
+        <p class="eyebrow eyebrow--light">Как мы работаем</p>
+        <h2 class="section__title">От зерна до чашки — 4 шага</h2>
+        <ol class="steps">
+          <li class="steps__item reveal">
+            <h3 class="steps__title">Отбираем</h3>
+            <p class="steps__text">Пробуем образцы и берём только лоты с оценкой от 84 баллов.</p>
+          </li>
+          <li class="steps__item reveal">
+            <h3 class="steps__title">Обжариваем</h3>
+            <p class="steps__text">Подбираем профиль под каждый сорт: светлый для фильтра, средний для эспрессо.</p>
+          </li>
+          <li class="steps__item reveal">
+            <h3 class="steps__title">Проверяем</h3>
+            <p class="steps__text">Каждую партию дегустируем на следующий день после обжарки.</p>
+          </li>
+          <li class="steps__item reveal">
+            <h3 class="steps__title">Отправляем</h3>
+            <p class="steps__text">Пакуем в пачки с клапаном и отправляем в тот же день.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">Отзывы</p>
+        <h2 class="section__title">Что говорят гости</h2>
+        <ul class="reviews">
+          <li class="card review reveal">
+            <blockquote class="review__text">«Взяла Эфиопию под воронку — такого яркого вкуса дома ещё не получалось».</blockquote>
+            <p class="review__author">Анна <span class="review__meta">· заказывает 6 месяцев</span></p>
+          </li>
+          <li class="card review reveal">
+            <blockquote class="review__text">«Смесь „Утро“ — идеальна для капучино. Привезли через полтора часа».</blockquote>
+            <p class="review__author">Тимур <span class="review__meta">· первый заказ</span></p>
+          </li>
+          <li class="card review reveal">
+            <blockquote class="review__text">«Удобно, что мелют под гейзер. И дата обжарки всегда свежая».</blockquote>
+            <p class="review__author">Ольга <span class="review__meta">· заказывает год</span></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--raised" id="faq">
+      <div class="container container--narrow">
+        <p class="eyebrow">Вопросы</p>
+        <h2 class="section__title">Частые вопросы</h2>
+        <div class="faq">
+          <details class="faq__item">
+            <summary class="faq__question">Сколько хранится обжаренный кофе?</summary>
+            <p class="faq__answer">Лучший вкус — первые 4–6 недель после обжарки. Храните пачку закрытой, в тёмном месте и не в холодильнике.</p>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__question">Можно ли смолоть кофе?</summary>
+            <p class="faq__answer">Да. Укажите способ заваривания в комментарии к заказу, и мы смелем под него.</p>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__question">Сколько стоит доставка?</summary>
+            <p class="faq__answer">По городу — бесплатно от 1 500 ₽. В другие города — по тарифу службы доставки.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ORDER FORM -->
+    <section class="section" id="order">
+      <div class="container container--narrow">
+        <p class="eyebrow">Заказ</p>
+        <h2 class="section__title">Оставьте заявку — перезвоним за 10 минут</h2>
+
+        <form class="form card" id="order-form" novalidate>
+          <div class="form__field">
+            <label class="form__label" for="name">Имя</label>
+            <input class="input" id="name" name="name" type="text" autocomplete="given-name" required minlength="2" aria-describedby="name-error">
+            <p class="form__error" id="name-error" aria-live="polite"></p>
+          </div>
+
+          <div class="form__field">
+            <label class="form__label" for="phone">Телефон</label>
+            <input class="input" id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 900 000-00-00" required aria-describedby="phone-error">
+            <p class="form__error" id="phone-error" aria-live="polite"></p>
+          </div>
+
+          <div class="form__field">
+            <label class="form__label" for="grind">Помол</label>
+            <select class="input" id="grind" name="grind">
+              <option>В зерне</option>
+              <option>Под эспрессо</option>
+              <option>Под турку</option>
+              <option>Под фильтр</option>
+            </select>
+          </div>
+
+          <label class="checkbox">
+            <input class="checkbox__input" type="checkbox" id="consent" name="consent" required aria-describedby="consent-error">
+            <span class="checkbox__text">Согласен на обработку персональных данных</span>
+          </label>
+          <p class="form__error" id="consent-error" aria-live="polite"></p>
+
+          <button class="btn btn--primary btn--lg form__submit" type="submit">Отправить заявку</button>
+          <p class="form__success" id="form-success" role="status" hidden>Спасибо! Мы скоро позвоним.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">© 2026 Зерно. Учебный проект — вёрстка лендинга.</p>
+      <a class="footer__top" href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
